@@ -30,7 +30,7 @@ Please, organize the URLs under the *chapter* path, i.e. start all permalinks fo
 All pages which represent chapters should be labelled with the *chapter* tag.
 
 Below the information block, content can be added in the same way as for a standard markdown file.
-See the [Markdown page](./Markdown.md) for more resources about formatting markdown files.
+See the [Markdown page](https://github.com/klamma/ar-for-eu-book/wiki/Markdown) for more resources about formatting markdown files.
 
 ## Adding new Chapters
 
