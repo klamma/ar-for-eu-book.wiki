@@ -1,5 +1,3 @@
-# Markdown
-
 Markdown is GitHub's formatting language for documentation.
 A MMarkdown page can be converted to HTML code.
 Thus, Markdown allows authors to focus on the content without cluttering the source file with HTML tags.
