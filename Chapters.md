@@ -24,7 +24,7 @@ There is a setup layout called `page` which should be used for all chapters.
 It will automatically be inserted as a top-level heading on the page.
 Additionally, this value will also determine the name of the page in the browser's tab.
 - The permalink value states how the chapter's URL will be constructed relative to its base path.
-If the base path is [http://www.hostname.de/ar-for-eu-book/](), the example permalink `/chapter/chapterTitle/` forms the URL [http://www.hostname.de/ar-for-eu-book/chapter/chapterTitle]().
+If the base path is [http://www.example.com/ar-for-eu-book/](), the example permalink `/chapter/chapterTitle/` forms the URL [http://www.example.com/ar-for-eu-book/chapter/chapterTitle]().
 Please, organize the URLs under the *chapter* path, i.e. start all permalinks for chapters with */chapter/*.
 - The categories value can be used to define tags for each page, e.g. for alternative content indices.
 All pages which represent chapters should be labelled with the *chapter* tag.
