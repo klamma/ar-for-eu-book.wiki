@@ -10,5 +10,6 @@ It acts as a starting point and guideline for new contributors.
 - [Writing in Markdown](https://github.com/klamma/ar-for-eu-book/wiki/Markdown)
 - [Structure and Formatting of Chapters](https://github.com/klamma/ar-for-eu-book/wiki/Chapters)
 - Tools
+  - [Creating Figures](https://github.com/klamma/ar-for-eu-book/wiki/Figures)
   - [AutoRelativePath](https://github.com/klamma/ar-for-eu-book/wiki/AutoRelativePath)
   - [Status Badges](https://github.com/klamma/ar-for-eu-book/wiki/Badges)
