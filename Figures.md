@@ -8,15 +8,15 @@ Markdown already supports a simple way of embedding an image in the document:
 
 The command starts with an exclamation mark to indicate that an image is referenced.
 In square brackets, an alternative title is specified.
-It is shown in case that the image could not be loaded (and might also be used by some screen-readers for visually impared).
+It is shown in case that the image could not be loaded (and might be used by some screen-readers for visually impaired).
 The round brackets contain the full URL to the image.
 
 ### Auto-Relative Paths
 
 A drawback of the native Markdown method is that the absolute URL of the image needs to be specified.
 If the book is transferred to another URL, all image links will be broken.
-Therefore, a tool was created which automaticallly generated the URLs based on the deployment.
-At the top of the page, the usage of the tool needs to be delcared:
+Therefore, a tool was created which automatically generated the URLs based on the deployment.
+At the top of the page, the usage of the tool needs to be declared:
 
 ```{% include autoRelativePath.html %}```
 
@@ -25,18 +25,18 @@ Simply write ```{{pathToRoot}}``` and append the folder path to the image from t
 
 **Example**: 
 
-![Image Alt Text]({{pathToRoot}}/assets/figures/exampleImage.png)
+```![Image Alt Text]({{pathToRoot}}/assets/figures/exampleImage.png)```
 
 ### Figure with Caption
 
 Another premade tool allows authors to create figures with captions.
-The following steps can simply be copied to create the figure:
+The following steps can be performed to create the figure:
 
 1. Include the autoRelativePath at the top of the chapter:
   `{% include autoRelativePath.html %}`
 2. Include the following figure snippet and change the values accordingly:
   `{% include image.html url="/assets/figures/relativePathToFigure.png" base=pathToRoot description="Caption of the figure" %}`
-    - Specify the relative url starting at the base folder of the book to the url field.
+    - Specify the relative URL starting at the base folder of the book to the url field.
 	- Specify the caption in the description field.
 	- Do not change the base field.
 	  It should always state pathToRoot.
