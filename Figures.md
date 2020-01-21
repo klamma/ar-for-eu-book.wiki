@@ -27,6 +27,8 @@ Simply write ```{{pathToRoot}}``` and append the folder path to the image from t
 
 ```![Image Alt Text]({{pathToRoot}}/assets/figures/exampleImage.png)```
 
+Further information on auto-relative path can be found [here](https://github.com/klamma/ar-for-eu-book/wiki/AutoRelativePath)
+
 ### Figure with Caption
 
 Another premade tool allows authors to create figures with captions.
@@ -60,4 +62,4 @@ In fact, the tool which provides a figure with caption was created this way:
 
 ## Usage Recommendations
 
-It is recommended to use *AutoRelativePaths* for figures without a caption and otherwise use the *Figure with Caption* tool.
+It is recommended to use *auto-relativePaths* for figures without a caption and otherwise use the *Figure with Caption* tool.
