@@ -27,6 +27,7 @@ categories: chapter
   The following layouts are available:
 
 | Layout | Description |
+| --- | --- |
 | reading_chapter | This is a classic text chapter about a topic. |
 | tutorial | This chapter mainly consists of hands-on exercises but they do not require programming knowledge. |
 | programming_exercise | This chapter mainly consists of a programming exercise. Basic programming knowledge is required. |
